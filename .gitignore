@@ -1,0 +1,54 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables and local config
+.env
+.env.*
+!.env.example
+
+# Local app/runtime files
+*.log
+*.tmp
+*.temp
+.cache/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Test and coverage output
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large generated ML outputs
+models/
+checkpoints/
+runs/
+wandb/
+
+# Keep committed model artifacts used by the app.
+!artifacts/class_dictionary.json
+!artifacts/saved_model.pkl

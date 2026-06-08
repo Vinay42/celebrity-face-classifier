@@ -1,0 +1,11 @@
+Flask
+gunicorn
+requests
+python-dotenv
+gradio
+numpy
+opencv-python-headless
+PyWavelets
+scikit-learn
+joblib
+pillow
